@@ -1,8 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { CopilotChat } from "@copilotkit/react-ui";
-import { useCopilotChat } from "@copilotkit/react-core/v2";
 import { Sparkles, Menu } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { GenerativeUIRegistry } from "@/components/renderers/GenerativeUIRegistry";
@@ -109,10 +108,6 @@ export default function Home() {
       <div className="flex-1 overflow-hidden">
         <CopilotChat
           className="h-full"
-          labels={{
-            title: "Aqua Copilot",
-            chatInputPlaceholder: "Ask about a fish pen, FCR, mortality, or harvest planning…",
-          }}
           suggestions={[
             { title: "Check pen status", message: "Look up the data for PEN-A1 and tell me if there are any concerns." },
             { title: "Harvest plan", message: "Compare PEN-A1 and PEN-A2. Which one is closer to harvest size?" },

@@ -1,0 +1,34 @@
+{
+  "name": "aqua-copilot-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ag-ui/core": "^0.0.56",
+    "@copilotkit/react-core": "1.59.5",
+    "@copilotkit/react-ui": "1.59.5",
+    "@copilotkit/runtime": "1.59.5",
+    "@copilotkit/shared": "1.59.5",
+    "framer-motion": "12.40.0",
+    "lucide-react": "1.17.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "recharts": "3.8.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}
